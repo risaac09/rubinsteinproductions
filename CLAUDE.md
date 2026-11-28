@@ -18,4 +18,3 @@ This is the credibility test. Failures kill the product. If you change copy, run
 
 ## Routing
 - Tier: 2, a public view.
-- Model routing: most site copy and component work lands at the Sonnet tier.
