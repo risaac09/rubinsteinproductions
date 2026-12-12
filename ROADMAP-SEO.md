@@ -735,7 +735,7 @@ Inside `<body>`, after the `<div id="root">` line:
 ```html
   <noscript>
     <p>Rubinstein Productions — Facilitation and film for mission-driven professionals. Please enable JavaScript to view this site.</p>
-    <p><a href="mailto:risaac09@gmail.com">Contact: risaac09@gmail.com</a></p>
+    <p><a href="mailto:isaac@rubinsteinproductions.com">Contact: isaac@rubinsteinproductions.com</a></p>
   </noscript>
 ```
 
@@ -771,7 +771,7 @@ Replace `YOUR_FORM_ID` with the actual ID.
 
 Also check that the form shows a success/error state after submission. The code already handles `status === 'success'` and `status === 'error'` — verify that these states render visible feedback messages. If not, ensure there are JSX blocks that show:
 - Success: "Message sent. I'll be in touch within 48 hours."
-- Error: "Something went wrong. Try emailing risaac09@gmail.com directly."
+- Error: "Something went wrong. Try emailing isaac@rubinsteinproductions.com directly."
 
 ### Verify
 

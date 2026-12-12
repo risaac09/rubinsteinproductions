@@ -17,7 +17,6 @@ index.html                                  — homepage
 about.html                                  — long-scroll bio
 press.html                                  — press kit + downloads
 case-studies/central-providence-unidos.html — case study 01
-case-studies/workday-sch-2026.html          — case study 02
 case-studies/genesis-design-challenge.html  — case study 03
 tokens.css                                  — design tokens (palette, type, spacing)
 page.css                                    — shared page-shell styles
