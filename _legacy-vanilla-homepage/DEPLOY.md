@@ -40,9 +40,6 @@ Before pushing the site live, confirm:
   - `index.html` (contact section)
   - `about.html` (contact section)
   Change before publishing if outdated.
-- [ ] **Pricing display** — `from $1,500` and `from $3,000` appear in `index.html`
-  service cards. The canonical doc lists ranges ($1,500–2,500 / $3–8K). If you'd
-  prefer ranges or "starting from," update the `<span>` in the service cards.
 - [ ] **Email addresses** — `isaac@rubinsteinproductions.com` (general) and
   `press@rubinsteinproductions.com` (press) appear throughout. Both must resolve at
   the host before launch.

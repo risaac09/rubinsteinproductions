@@ -250,7 +250,7 @@ import usePageMeta from '../hooks/usePageMeta.js'
 // ...
 usePageMeta({
   title: 'Services & Pricing',
-  description: 'Three tiers of facilitated video production. The Mirror (single session, $500), The Map (full package, $5K–$12K), The Territory (monthly, $4K–$8K/mo).',
+  description: 'Three tiers of facilitated video production. The Mirror (single session), The Map (full package), The Territory (monthly).',
   path: '/services',
 })
 ```
@@ -412,7 +412,6 @@ import StructuredData from '../components/StructuredData.jsx'
   areaServed: [
     { '@type': 'City', name: 'Seattle' },
   ],
-  priceRange: '$500 - $12,000',
   serviceType: ['Video Production', 'Facilitation', 'Brand Strategy', 'Voice Liberation'],
   sameAs: [
     'https://www.linkedin.com/in/isaacrubinstein/',
